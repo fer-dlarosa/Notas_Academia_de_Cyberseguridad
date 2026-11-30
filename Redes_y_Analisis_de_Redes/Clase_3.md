@@ -61,7 +61,7 @@ HTTPS: 443
 los encabezados corruptos se checan a traves del checksum.
 
 puerto comunes
-![](<assets/Pasted image 20261114113242.png>)
+![](assets/Pasted%20image%2020261114113242.png)
 
 ## Establecmineto de Conexcion
 
@@ -69,11 +69,11 @@ Proceso a traves de :
 Secquence, Acknoloedgment, SrcPort, DstPort, Window
 la fase de conexcion de tres vias debe ocurri antes de que pueda proceder la tranferencia de datos
 
-![](<assets/Pasted image 20261114113943.png>)
+![](assets/Pasted%20image%2020261114113943.png)
 
 
 Finalizacion de Sesion
-![](<assets/Pasted image 20261114114230.png>)
+![](assets/Pasted%20image%2020261114114230.png)
 
 al final de la sesion se genera una secuencia de terminacion de 4 vias.
 
@@ -89,12 +89,12 @@ La capa de internet de modelo TPC/IP y sus protocolos de internet IP definen dir
 ## Comandos de Red
 
 
-![](<assets/Pasted image 20261114121000.png>)
+![](assets/Pasted%20image%2020261114121000.png)
 
 ipconfig /? -> ayuda del parametro ipconfig
 ipconfig /all -> regresa todos los datos incluyendo el MAC
 
-![](<assets/Pasted image 20261114121537.png>)
+![](assets/Pasted%20image%2020261114121537.png)
 
 comando a capa nivel 3, verifica si la conexion existe
 puertos estan en capa de transporte
@@ -103,7 +103,7 @@ el ping usa el ISMP y utiliza un protocolo tipo echo, que sirve para escuchar un
 
 el comando ping no me dice si cuando la conexion se reompe para hacer uso usamos el traceroute
 
-![](<assets/Pasted image 20261114122800.png>)
+![](assets/Pasted%20image%2020261114122800.png)
 
 el protocolo de resolucion de direcciones ARP
 
@@ -112,7 +112,7 @@ Checa todas las direcciones IP a las que esta conectado el equipo
 el comando nslookup, checa la conexion con servers o host locales o desconocidos
 
 
-![](<assets/Pasted image 20261114123811.png>)
+![](assets/Pasted%20image%2020261114123811.png)
 
 route es para minpulacion de tablas de enrutamiento
 

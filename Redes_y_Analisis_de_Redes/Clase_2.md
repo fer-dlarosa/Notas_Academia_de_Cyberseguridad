@@ -2,13 +2,10 @@
 
 **OSI** - Open Systesm Interconnection
 
-es modelo generalizado que se puede usar para estandarizar la comunicacion de diferentes provedores
-
-es un modelo de referencia de como deben tener lugar las comunicaciones. divide la agrupacion en **capas**.
-
-un sistema bajo este esquema de llama **arquitectura en capas**
-
-se usa para comprender los procesos de comunicaion y ver que funciones se realiza por cada capa. si se desarrolla un protocolo para cada capa solo nos preoucapamos por el protocolo de cada capa.
+Es modelo generalizado que se puede usar para estandarizar la comunicacion de diferentes provedores.
+Es un modelo de referencia de como deben tener lugar las comunicaciones. divide la agrupacion en **capas**.
+Un sistema bajo este esquema de llama **arquitectura en capas**.
+Se usa para comprender los procesos de comunicaion y ver que funciones se realiza por cada capa. si se desarrolla un protocolo para cada capa solo nos preoucapamos por el protocolo de cada capa.
 
 ## ventajas del modelo OSI
 divide en proceso de la red en componentes mas pequenos y simples.

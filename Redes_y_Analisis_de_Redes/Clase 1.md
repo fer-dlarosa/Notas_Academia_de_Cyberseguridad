@@ -22,19 +22,19 @@ Tipos de Redes:
 forma en como que conectan los componenetes, tipos:
 - Punto a Punto (dos componentes)
 
-![](<assets/Pasted image 20261130000205.png>)
+![](assets/Pasted%20image%2020261130000205.png)
 
 - Estrella (dispositivo Central a los comnponenetes)
 
-![](<assets/Pasted image 20261130000234.png>)
+![](assets/Pasted%20image%2020261130000234.png)
 
 - Bus (todos los componenetes en un solo cable)
 
-![](<assets/Pasted image 20261130000313.png>)
+![](assets/Pasted%20image%2020261130000313.png)
 
 - Anillo (conexion en sentidos separados)
 
-![](<assets/Pasted image 20261130000409.png>)
+![](assets/Pasted%20image%2020261130000409.png)
 
 **Topologia Fisica**: Describe como estan cableados los componentes
 **Topologia Logica**: Describe como se comunican los componentes a traves de la Topologia Fisica
@@ -85,7 +85,7 @@ Una defensa eficaz debe de Enfocarse en tres cosas:
 - Ataque de acceso
 - DoS (Denegacion de Servicio)
 
-![](<assets/Pasted image 20261130002542.png>)
+![](assets/Pasted%20image%2020261130002542.png)
 
 
 
