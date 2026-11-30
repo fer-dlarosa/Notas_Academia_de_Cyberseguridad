@@ -1,4 +1,7 @@
 {
   "useMarkdownLinks": true,
-  "attachmentFolderPath": "Redes_y_Analisis_de_Redes/Assets"
+  "attachmentFolderPath": "Redes_y_Analisis_de_Redes/Assets",
+  "showUnsupportedFiles": true,
+  "openBehavior": "",
+  "newLinkFormat": "relative"
 }
