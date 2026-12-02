@@ -109,7 +109,7 @@ Conecta directamente los medios para realizar envio de datos:
 "**P**lease **D**o **N**ot **T**hrow **S**ausage **P**izza **A**way"
 Phyisical, Data, Network, Transport, Session, Presentation, Application
 
-### Comunicacion en la Red
+## Comunicacion en la Red
 Cuando la informacion para de capas superiores a inferiores, cada capa agrega mas informacion a los datos originales, como los encabezados y avanzes este proceso se llama **encapsulacion**
 
 PDU (Protocol Data Unit):  Sirve para describir datos y su encabezados
